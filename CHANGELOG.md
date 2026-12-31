@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.2 (2027-01-01)
+
+- If your phone runs low on memory and closes the app while you take or choose a photo, the photo now opens when you come back.
+- The print window starts with the paper and direction you chose, real-size prints keep their last edge, and white lines show on a printed empty grid.
+- A square of 1.23 cm is shown as 1.23, and a shared comparison keeps your drawing where you lined it up.
+
 ## 1.4.1 (2026-12-31)
 
 - The Android version no longer has ads, and both picture packs are open from the start.
