@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1 (2026-12-31)
+
+- The Android version no longer has ads, and both picture packs are open from the start.
+
 ## 1.4.0 (2026-12-31)
 
 - Every grid line now lands on a mark of your ruler (a millimeter or 1/16 inch), so the grid is easy to rule by hand. Before the first square, the app shows how to rule the grid on your paper.
